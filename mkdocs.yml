@@ -1,0 +1,43 @@
+﻿site_name: Code dove
+site_url: https://mydomain.org/code_dove
+repo_url: https://github.com/dhairya2003vashishtha/code_dove
+repo_name: Code dove
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  logo: code_dove.png
+  icon:
+    repo: fontawesome/brands/github
+  favicon: code_dove.png
+  features:
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - search.suggest
+    - navigation.footer
+    - navigation.path
+    - navigation.top
+  palette:
+    - scheme: default
+      primary: amber
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: amber
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+        primary: amber
+        accent: amber
+plugins:
+  - search
+  - awesome-nav
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/dhairya2003vashishtha
+copyright: Copyright &copy; 2026 - dhairya Rodriguez
